@@ -15,7 +15,8 @@ Transferring assets from a wallet to Hyperliquid requires the same underlying ne
 When sending an amount of USDC on `base` to USDC on `arbitrum` erroneously, then this amount is subtracted from `base`, but not added to `arbitrum` (on Hyperliquid). It is not possible to undo this transaction, and the money could be considered lost. This leads to the question: Is there an alternative to recovering the funds?
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-    <img src="/assets/images/2025-08-30-hpl-wallet-fix/im1.jpg" alt="Description" style="max-width: 200px; height: auto;">
+    <!-- <img src="/assets/images/2025-08-30-hpl-wallet-fix/im1.jpg" alt="Description" style="max-width: 200px; height: auto;"> -->
+    {% include image.html src="/assets/images/2025-08-30-hpl-wallet-fix/im1.jpg" alt="Description" style="max-width: 200px; height: auto;" %}
 </div>
 
 ## Solution
@@ -27,8 +28,8 @@ The recovery is possible, because the deposit address is tied to the wallet from
 First, we have to export the Hyperliquid wallet. For this, go to the settings, and click on `Export Email Wallet`. After that, copy the private key and seed phrase.
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-    <img src="/assets/images/2025-08-30-hpl-wallet-fix/im2.jpg" alt="Hyperliquid Export 1" style="max-width: 200px; height: auto;">
-    <img src="/assets/images/2025-08-30-hpl-wallet-fix/im3.jpg" alt="Hyperliquid Export 2" style="max-width: 200px; height: auto;">
+    {% include image.html src="/assets/images/2025-08-30-hpl-wallet-fix/im2.jpg" alt="Hyperliquid Export 1" style="max-width: 200px; height: auto;" %}
+    {% include image.html src="/assets/images/2025-08-30-hpl-wallet-fix/im3.jpg" alt="Hyperliquid Export 2" style="max-width: 200px; height: auto;" %}
 </div>
 
 ### Importing Hyperliquid wallet to Coinbase wallet
@@ -36,7 +37,7 @@ First, we have to export the Hyperliquid wallet. For this, go to the settings, a
 You can import the Hyperliquid wallet to Coinbase wallet, MetaMask or others. For Coinbase we need the seed phrase that we saved (not the private key). Then we proceed with the following steps: Open the app, open the address management, click on `Import a wallet`, then on `Recovery phrase` and enter the recovered phrase manually. It should be a 12 word sentence such as this `apple banana cherry dog eagle fish grape house igloo jump kite lemon`.
 
 <div style="display: flex; justify-content: center; align-items: center; gap: 10px; padding: 10px;">
-    <img src="/assets/images/2025-08-30-hpl-wallet-fix/im4.png" alt="Hyperliquid Import" style="max-height: 300px; height: auto;">
+    {% include image.html src="/assets/images/2025-08-30-hpl-wallet-fix/im4.png" alt="Hyperliquid Import" style="max-height: 300px; height: auto;" %}
 </div>
 
 After that, the "lost" funds should appear in the Coinbase wallet. You can swap the USDC funds directly from `base` to `arbitrum` if you want them to appear on Hyperliquid.
