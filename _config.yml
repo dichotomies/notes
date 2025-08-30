@@ -1,0 +1,11 @@
+title: Personal notes
+description: Personal notes
+baseurl: "" # Leave empty for local development
+url: "http://localhost:4000" # Local development URL
+theme: minima # Default Jekyll theme
+plugins:
+  - jekyll-feed
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
